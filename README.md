@@ -5,7 +5,7 @@ Excel analytics case study for order value, category mix, region and channel usi
 ![E-commerce dashboard overview](screenshots/dashboard-overview.png)
 
 ## Use the dashboard
-- [Open the interactive dashboard preview](https://nikitagulia.github.io/project-dashboard.html?project=ecommerce-data-dashboard-analysis).
+- [Open the interactive dashboard preview](https://nikitagulia.github.io/ecommerce-data-dashboard-analysis/dashboard/).
 - In Excel, import `data/sample.csv` as a table and follow `docs/EXCEL_GUIDE.md` for PivotTables, sales formulas, charts and slicers.
 - Local preview: run `python -m http.server 8000` from the repository root and visit `/dashboard/`. Internet is needed for the hosted dashboard engine and Chart.js.
 
